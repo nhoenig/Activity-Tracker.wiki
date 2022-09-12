@@ -12,8 +12,8 @@ ID | Requirement | Priority | Comment
 8 | Users should be able to update meals | Medium | None
 9 | Users should be able to view records of past meals | Medium | None
 10 | Users should be able to delete meals | Low | None
-11 | Users should be able to track fitness as part of their fitness goal | High | None
+11 | Users should be able to track fitness as part of their activity goal | High | None
 12 | Users should be able to create “exercises” | High | "Exercises" defined as any activity requiring physical effort in which calories are consumed 
 13 | Users should be able to update exercises | Medium | None
 14 | Users should be able to delete exercises | Low | None
-15 | Users should be able to set exercise and caloric intake goals | High | None
+15 | Users should be able to set activity goals | High | Caloric intake and exercise goals
